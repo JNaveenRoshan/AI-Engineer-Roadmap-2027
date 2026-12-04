@@ -317,7 +317,7 @@ Where to grow from here
 ## Episodes so far
 | # | Episode | Notes |
 |---|---------|-------|
-| 1 | AI Engineer Roadmap 2027: everything you need to learn, in order | [notes](modules/00-start-here/ep01/notes.md) |
+| 1 | AI Engineer Roadmap 2027: everything you need to learn, in order | [notes](modules/00-start-here/ep01/) |
 
 ## Keep learning
 Every module folder lists free resources for that topic. The best places to start:

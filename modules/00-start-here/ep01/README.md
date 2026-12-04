@@ -1,5 +1,7 @@
 # AI Engineer Roadmap 2027 — Episode 1 Notes
-*Black Shirt Engineer · Naveen · free to download and share*
+**Module 0: Start here** · [module page](../) · *Black Shirt Engineer · Naveen · free to download and share*
+
+📺 Video: [Black Shirt Engineer on YouTube](https://www.youtube.com/@BlackShirtEngineer) · 📄 [Module 0 cheat sheet (PDF)](../cheatsheet.pdf) · 🗺️ [The full roadmap](../../../README.md#the-roadmap)
 
 ## What an AI engineer does
 Builds products on top of AI models. You connect models to data, tools and users, test that it works, and run it in production. Day to day: prompts · data · APIs · agents · evals · deployment.
@@ -31,4 +33,5 @@ A laptop · free tools (Python, VS Code, Git, Ollama) · Python basics help but 
 ## Word of the day: AI model
 A program that learned patterns from lots of data and uses them to answer, predict or create. Every episode ends with one new word.
 
-**Next:** Episode 2 — Course overview: every module and what you'll build.
+---
+[Module 0](../) · [Next: Episode 2 →](../ep02/)
