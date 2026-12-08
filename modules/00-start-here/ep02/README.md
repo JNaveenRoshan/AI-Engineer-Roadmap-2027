@@ -2,7 +2,7 @@
 
 **Module 0: Start here** · [module page](../) · *Black Shirt Engineer · Naveen · free to download and share*
 
-📺 Video: [Black Shirt Engineer on YouTube](https://www.youtube.com/@BlackShirtEngineer) · 📄 [Module 0 cheat sheet (PDF)](../cheatsheet.pdf)
+📺 Video: [Watch this episode on YouTube](https://youtu.be/ixHDu7tmMzs) · 📄 [Module 0 cheat sheet (PDF)](../cheatsheet.pdf)
 
 ## The whole course
 **16 modules · 84 episodes · one real project, built from scratch.** New words? Don't worry: every one is explained when we get there.
