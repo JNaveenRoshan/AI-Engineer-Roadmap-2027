@@ -2,7 +2,7 @@
 
 **Module 0: Start here** · [module page](../) · *Black Shirt Engineer · Naveen · free to download and share*
 
-📺 Video: [Black Shirt Engineer on YouTube](https://www.youtube.com/@BlackShirtEngineer) · 📄 [Module 0 cheat sheet (PDF)](../cheatsheet.pdf)
+📺 Video: [Watch this episode on YouTube](https://youtu.be/YwHbS6TxcpU) · 📄 [Module 0 cheat sheet (PDF)](../cheatsheet.pdf)
 
 ## One warning first: titles lie
 Companies use job titles differently. **Read what the job asks you to do**, not the title.
