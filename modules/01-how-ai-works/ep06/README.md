@@ -2,7 +2,7 @@
 
 **Module 1: How AI works** · [module page](../) · *Black Shirt Engineer · Naveen · free to download and share*
 
-📺 Video: [Black Shirt Engineer on YouTube](https://www.youtube.com/@BlackShirtEngineer) · 📄 [Module 1 cheat sheet (PDF)](../cheatsheet.pdf)
+📺 Video: [Watch this episode on YouTube](https://youtu.be/zA50DByzky4) · 📄 [Module 1 cheat sheet (PDF)](../cheatsheet.pdf)
 
 ## Learning like a student
 Do a practice question → check the answer at the back of the book → see how far off you were → do the next one a bit differently. A model learns the same way, thousands or billions of times.
